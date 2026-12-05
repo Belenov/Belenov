@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="201" viewBox="0 0 410 201" role="img" aria-label="Modular-Discord-Bot">
+<rect x="1" y="12" width="408" height="188" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+<path d="M6 15 C11.466 7.236 27.864 7.236 33.33 12 C37.521 6.34 50.092 6.34 54.282 12 C61.284 3.282 82.291 3.282 89.293 12 C93.981 6.161 108.044 6.161 112.732 12 C116.57 6.882 128.086 6.882 131.924 12 C138.98 3.302 160.146 3.302 167.201 12 C179.213 3.018 215.25 3.018 227.263 12 C238.147 1.51 270.8 1.51 281.684 12 C292.23 4.02 323.867 4.02 334.412 12 C339.743 6.73 355.734 6.73 361.065 12 C369.417 1.899 394.473 1.899 402.825 12 C403.06 8.783 403.765 8.783 404 12 Q403.413 17.727 402.825 15 Q381.945 17.647 361.065 15 Q347.738 17.544 334.412 15 Q308.048 16.242 281.684 15 Q254.474 16.293 227.263 15 Q202.893 16 197.893 16 Q196.893 25.876 194.893 25.876 Q192.893 25.876 191.893 16 Q186.893 16 167.201 15 Q152.119 16 147.119 16 Q146.119 24.758 144.119 24.758 Q142.119 24.758 141.119 16 Q136.119 16 131.924 15 Q122.328 15.841 112.732 15 Q101.012 16.604 89.293 15 Q71.788 16.029 54.282 15 Q43.806 17.992 33.33 15 Q19.665 15.587 6 15Z" fill="#f0f6fc"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="24" y="59" font-size="22">🎮</text>
+<text x="58" y="58" font-size="18" font-weight="600" fill="#58a6ff">Modular-Discord-Bot</text>
+<text x="24" y="95" font-size="14" fill="#8b949e">Modular bot on discord.py. Modules are</text><text x="24" y="117" font-size="14" fill="#8b949e">switched on and off in the config: game</text><text x="24" y="139" font-size="14" fill="#8b949e">server status, whitelist, logging.</text>
+<line x1="24" x2="386" y1="153" y2="153" stroke="#30363d" stroke-width="1"/>
+<circle cx="30" cy="175" r="6" fill="#3572a5"/><text x="44" y="180" font-size="13" fill="#e6edf3">Python</text><text x="386" y="180" font-size="13" fill="#8b949e" text-anchor="end">discord.py · YAML</text>
+</g>
+</svg>

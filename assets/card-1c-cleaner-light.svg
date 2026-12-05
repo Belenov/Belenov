@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="201" viewBox="0 0 410 201" role="img" aria-label="1C-Cleaner">
+<rect x="1" y="12" width="408" height="188" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<path d="M6 15 C11.484 5.031 27.938 5.031 33.422 12 C41.847 3.524 67.121 3.524 75.545 12 C82.297 5.284 102.552 5.284 109.303 12 C118.301 2.782 145.294 2.782 154.291 12 C163.498 2.362 191.119 2.362 200.326 12 C204.155 7.179 215.642 7.179 219.471 12 C222.798 7.086 232.777 7.086 236.103 12 C247.343 1.551 281.062 1.551 292.302 12 C297.992 5.143 315.061 5.143 320.751 12 C326.2 4.506 342.549 4.506 347.999 12 C359.199 1.908 392.8 1.908 404 12 Q375.999 16.334 347.999 15 Q334.375 17.807 320.751 15 Q306.526 17.637 292.302 15 Q267.834 16 262.834 16 Q261.834 22.302 259.834 22.302 Q257.834 22.302 256.834 16 Q251.834 16 236.103 15 Q227.787 17.896 219.471 15 Q209.899 16.308 200.326 15 Q177.309 15.903 154.291 15 Q131.797 16.158 109.303 15 Q101.445 16 96.445 16 Q95.445 24.506 93.445 24.506 Q91.445 24.506 90.445 16 Q85.445 16 75.545 15 Q54.484 17.046 33.422 15 Q19.711 17.787 6 15Z" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="24" y="59" font-size="22">🧹</text>
+<text x="58" y="58" font-size="18" font-weight="600" fill="#0969da">1C-Cleaner</text>
+<text x="24" y="95" font-size="14" fill="#57606a">Clears the 1C cache safely. Checks that 1C</text><text x="24" y="117" font-size="14" fill="#57606a">isn't running, finds GUID folders, deletes</text><text x="24" y="139" font-size="14" fill="#57606a">them and prints a report.</text>
+<line x1="24" x2="386" y1="153" y2="153" stroke="#d0d7de" stroke-width="1"/>
+<circle cx="30" cy="175" r="6" fill="#3572a5"/><text x="44" y="180" font-size="13" fill="#1f2328">Python</text><text x="386" y="180" font-size="13" fill="#57606a" text-anchor="end">psutil · pathlib</text>
+</g>
+</svg>

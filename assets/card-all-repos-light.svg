@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="201" viewBox="0 0 410 201" role="img" aria-label="All repositories">
+<rect x="1" y="12" width="408" height="188" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+<path d="M6 15 C15.18 1.722 42.719 1.722 51.899 12 C62.22 3.709 93.184 3.709 103.505 12 C114.339 2.817 146.84 2.817 157.674 12 C169.922 3.889 206.664 3.889 218.912 12 C229.215 4.294 260.124 4.294 270.427 12 C282.481 -0.347 318.644 -0.347 330.699 12 C334.177 7.18 344.612 7.18 348.091 12 C355.761 4.76 378.771 4.76 386.441 12 C389.953 8.339 400.488 8.339 404 12 Q395.22 17.614 386.441 15 Q371.852 16 366.852 16 Q365.852 26.895 363.852 26.895 Q361.852 26.895 360.852 16 Q355.852 16 348.091 15 Q339.395 17.617 330.699 15 Q314.101 16 309.101 16 Q308.101 24.235 306.101 24.235 Q304.101 24.235 303.101 16 Q298.101 16 270.427 15 Q244.67 15.614 218.912 15 Q188.293 17.072 157.674 15 Q130.59 17.681 103.505 15 Q84.036 16 79.036 16 Q78.036 21.996 76.036 21.996 Q74.036 21.996 73.036 16 Q68.036 16 51.899 15 Q31.731 16 26.731 16 Q25.731 22.808 23.731 22.808 Q21.731 22.808 20.731 16 Q15.731 16 6 15Z" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="24" y="59" font-size="22">📂</text>
+<text x="58" y="58" font-size="18" font-weight="600" fill="#0969da">All repositories</text>
+<text x="24" y="95" font-size="14" fill="#57606a">Scripts, notes and handy tools I use</text><text x="24" y="117" font-size="14" fill="#57606a">to keep infrastructure in order.</text>
+<line x1="24" x2="386" y1="153" y2="153" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="180" font-size="13" font-weight="600" fill="#0969da">github.com/Belenov  →</text>
+</g>
+</svg>
