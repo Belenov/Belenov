@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Belenov/Belenov/main/assets/banner.svg" alt="Terminal: Maksim, sysadmin. Windows, Linux, Cisco, PowerShell, Python. Open to relocation. Happy New Year 2027!" width="100%">
+  <img src="https://raw.githubusercontent.com/Belenov/Belenov/main/assets/banner.svg" alt="Terminal: Maksim, sysadmin. Windows, Linux, Cisco, PowerShell, Python. Open to relocation." width="100%">
 </div>
 
 ## About me
@@ -8,6 +8,7 @@
 - Cisco certified. I like a tidy network and clean configs.
 - I automate routine work with PowerShell scripts and Python bots.
 - Calm under pressure, and I finish what I start.
+- Languages: Russian (native), English (conversational, still improving).
 - Open to relocation. Looking for a team that cares about results.
 
 ## Stack
@@ -63,9 +64,10 @@
 ## Contact
 
 <a href="mailto:belenov4@yandex.ru"><img src="https://img.shields.io/badge/Email_me-FC3F1D?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyIiB5PSI0LjUiIHdpZHRoPSIyMCIgaGVpZ2h0PSIxNSIgcng9IjIiLz48cGF0aCBkPSJNMi41IDZsOS41IDcgOS41LTciLz48L3N2Zz4%3D" alt="Email me"></a>
+<a href="https://t.me/moksimus"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
 
-`belenov4@yandex.ru`
+`belenov4@yandex.ru` · Telegram [@moksimus](https://t.me/moksimus)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Belenov/Belenov/main/assets/footer.svg" alt="$ exit  # thanks for stopping by. Happy New Year!" width="100%">
+  <img src="https://raw.githubusercontent.com/Belenov/Belenov/main/assets/footer.svg" alt="$ exit  # thanks for stopping by" width="100%">
 </div>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="191" viewBox="0 0 410 191" role="img" aria-label="All repositories">
+<rect x="1" y="2" width="408" height="188" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
+
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<text x="24" y="49" font-size="22">📂</text>
+<text x="58" y="48" font-size="18" font-weight="600" fill="#0969da">All repositories</text>
+<text x="24" y="85" font-size="14" fill="#57606a">Scripts, notes and handy tools I use</text><text x="24" y="107" font-size="14" fill="#57606a">to keep infrastructure in order.</text>
+<line x1="24" x2="386" y1="143" y2="143" stroke="#d0d7de" stroke-width="1"/>
+<text x="24" y="170" font-size="13" font-weight="600" fill="#0969da">github.com/Belenov  →</text>
+</g>
+</svg>

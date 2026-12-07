@@ -1,0 +1,29 @@
+name: Switch off the New Year theme
+
+on:
+  schedule:
+    - cron: "0 6 10 1 *" # January 10, 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Swap images
+        run: .github/scripts/switch-theme.sh
+
+      - name: Commit and push
+        run: |
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Switch off the New Year theme"
+          git push
