@@ -25,6 +25,24 @@
 | Bots & integrations | ![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white) ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![1C](https://img.shields.io/badge/1C-FFCC00?style=for-the-badge) |
 | Tools | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white) |
 
+<details>
+<summary><b>Networking in detail (CCNA / CCNP)</b></summary>
+
+| Topic | Protocols and tech |
+| :-- | :-- |
+| Switching | VLAN, 802.1Q trunking, VTP, STP / RSTP / MST, EtherChannel (LACP, PAgP), port security, DHCP snooping, DAI |
+| Routing | static routes, OSPF (single and multi-area), EIGRP, BGP (eBGP / iBGP), redistribution, route maps, PBR, VRF-lite |
+| Redundancy | HSRP, VRRP, GLBP |
+| IP services | DHCP, DNS, NAT / PAT, NTP, SNMP, Syslog, NetFlow |
+| Security | standard and extended ACL, AAA, RADIUS, TACACS+, 802.1X, IPsec |
+| WAN and overlay | GRE, IPsec VPN, DMVPN, MPLS basics, SD-WAN basics |
+| IPv6 | addressing, SLAAC, DHCPv6, OSPFv3 |
+| QoS | classification, DSCP marking, queuing, policing and shaping |
+| Wireless | WLC, CAPWAP, WPA2 / WPA3 |
+| Automation | Python, Ansible, REST API, NETCONF / RESTCONF |
+
+</details>
+
 ## Just for fun
 
 <div align="center">
