@@ -25,6 +25,13 @@
 | Bots & integrations | ![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white) ![discord.py](https://img.shields.io/badge/discord.py-5865F2?style=for-the-badge&logo=discord&logoColor=white) ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![1C](https://img.shields.io/badge/1C-FFCC00?style=for-the-badge) |
 | Tools | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white) |
 
+## Just for fun
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Belenov/Belenov/main/assets/northpole-map.svg" alt="A made-up holiday infrastructure for North Pole Inc.: a Sleigh CDN with a Snow WAF blocking a Grinch bot, a balancer, a Gift API, a Nice list database, a release pipeline and a sleigh dashboard. Fictional." width="100%">
+  <br><sub>North Pole Inc. is made up. None of this is a real network.</sub>
+</div>
+
 ## Projects
 
 <p align="center">
